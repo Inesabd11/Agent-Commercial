@@ -1,0 +1,92 @@
+{
+  "header": {
+    "export_id": "ITX-ZARA-55401",
+    "season": "2026-AUT",
+    "shipment": "EXP-10D",
+    "po": "55401",
+    "article": "ZARA-9941",
+    "style": "ZARA - SLIM RAW",
+    "prod_site": "DEMCO Confection Moknine 2",
+    "wash_site": "DEMCO Ozone Wash Express",
+    "date": "19.11.2026"
+  },
+  "rows": [
+    {
+      "kl": "03",
+      "gr": "01",
+      "material": "5022",
+      "description": "Tejido vaquero elastico Fast dye stretch denim 10.5oz",
+      "dim": 0,
+      "colour": "0099",
+      "operation": "Fast fashion slim jeans construction",
+      "category_fr": "Tissu Principal",
+      "contrib_demco": 0.0
+    },
+    {
+      "kl": "10",
+      "gr": "02",
+      "material": "1630",
+      "description": "forro bolsillo reciclado recycled poly cotton pocketing",
+      "dim": 0,
+      "colour": "0001",
+      "operation": "Pocket bags construction",
+      "category_fr": "Doublure Poches",
+      "contrib_demco": 1.0
+    },
+    {
+      "kl": "20",
+      "gr": "01",
+      "material": "2108",
+      "description": "cremallera metalica 14cm metallic zipper gunmetal",
+      "dim": 14,
+      "colour": "0099",
+      "operation": "Fly zip closure",
+      "category_fr": "Fermeture \u00e0 Glissi\u00e8re",
+      "contrib_demco": 1.0
+    },
+    {
+      "kl": "60",
+      "gr": "02",
+      "material": "6220",
+      "description": "boton zamak negro matte black button 17mm",
+      "dim": 17,
+      "colour": "0099",
+      "operation": "Waistband central button",
+      "category_fr": "Accessoires M\u00e9tal",
+      "contrib_demco": 1.0
+    },
+    {
+      "kl": "60",
+      "gr": "03",
+      "material": "6221",
+      "description": "remache plano grabado flat black rivet 9mm",
+      "dim": 9,
+      "colour": "0099",
+      "operation": "Corner pocket riveting",
+      "category_fr": "Accessoires M\u00e9tal",
+      "contrib_demco": 1.0
+    },
+    {
+      "kl": "60",
+      "gr": "09",
+      "material": "6930",
+      "description": "etiqueta composicion trazable ZDHC care label QR code",
+      "dim": 0,
+      "colour": "0001",
+      "operation": "Inner left side seam insertion",
+      "category_fr": "\u00c9tiquettes & Badges",
+      "contrib_demco": 0.0
+    },
+    {
+      "kl": "70",
+      "gr": "01",
+      "material": "7040",
+      "description": "hilo costura negro polyester thread black T40",
+      "dim": 0,
+      "colour": "0099",
+      "operation": "High tension seam assembly",
+      "category_fr": "Fils \u00e0 Coudre",
+      "contrib_demco": 1.0
+    }
+  ]
+}

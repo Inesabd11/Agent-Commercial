@@ -1,0 +1,92 @@
+{
+  "header": {
+    "export_id": "LS-CENTRIC-88210",
+    "season": "FW26",
+    "shipment": "DROP-01",
+    "po": "88210",
+    "article": "501-0115",
+    "style": "501 - ORIGINAL FIT",
+    "prod_site": "DEMCO Moknine Sewing 4",
+    "wash_site": "DEMCO Eco-Wash Stonewash",
+    "date": "19.11.2026"
+  },
+  "rows": [
+    {
+      "kl": "03",
+      "gr": "01",
+      "material": "5011",
+      "description": "Cone Denim rigid selvedge Heavyweight 13.5oz",
+      "dim": 0,
+      "colour": "0001",
+      "operation": "Main body 5-pocket construction",
+      "category_fr": "Tissu Principal",
+      "contrib_demco": 0.0
+    },
+    {
+      "kl": "10",
+      "gr": "02",
+      "material": "1620",
+      "description": "heavy drill ecru pocket bags (unbleached twill)",
+      "dim": 0,
+      "colour": "0100",
+      "operation": "Front pocket bags & coin pocket backing",
+      "category_fr": "Doublure Poches",
+      "contrib_demco": 1.0
+    },
+    {
+      "kl": "60",
+      "gr": "03",
+      "material": "6210",
+      "description": "copper rivets 6-prong vintage rivet",
+      "dim": 9,
+      "colour": "0247",
+      "operation": "Reinforce front pocket corners & coin pocket",
+      "category_fr": "Accessoires M\u00e9tal",
+      "contrib_demco": 1.0
+    },
+    {
+      "kl": "60",
+      "gr": "01",
+      "material": "6211",
+      "description": "two-horse button 501 pewter jeans button 28L",
+      "dim": 28,
+      "colour": "0250",
+      "operation": "Waistband shank button & fly button closure",
+      "category_fr": "Accessoires M\u00e9tal",
+      "contrib_demco": 1.0
+    },
+    {
+      "kl": "60",
+      "gr": "09",
+      "material": "6915",
+      "description": "leather patch two horse genuine cattle leather",
+      "dim": 0,
+      "colour": "0010",
+      "operation": "Back right waistband exterior patch",
+      "category_fr": "\u00c9tiquettes & Badges",
+      "contrib_demco": 0.0
+    },
+    {
+      "kl": "60",
+      "gr": "09",
+      "material": "6916",
+      "description": "woven red tab back pocket folded label",
+      "dim": 0,
+      "colour": "0300",
+      "operation": "Right back pocket structural seam insertion",
+      "category_fr": "\u00c9tiquettes & Badges",
+      "contrib_demco": 0.0
+    },
+    {
+      "kl": "70",
+      "gr": "01",
+      "material": "7080",
+      "description": "arcuate gold thread pocket embroidery thread",
+      "dim": 0,
+      "colour": "1409",
+      "operation": "Back pocket dual arcuate embroidery stitching",
+      "category_fr": "Fils \u00e0 Coudre",
+      "contrib_demco": 1.0
+    }
+  ]
+}

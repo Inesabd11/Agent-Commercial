@@ -1,0 +1,55 @@
+# ==========================================
+# Agent-Commercial .gitignore
+# ==========================================
+
+# Sensitive API Keys & Credentials (NEVER COMMIT)
+**/Gemini api key/api.txt
+**/Gemini api key/openrouterapi.txt
+*api.txt
+*openrouter*.txt
+*.key
+*.token
+.env
+.env.*
+secrets.toml
+.streamlit/secrets.toml
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+Prototype/.venv/
+**/venv/
+**/.venv/
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# Scratch & Temporary Runtime Cache
+Prototype/cache_bom.json
+Prototype/cache_pom.json
+**/cache_*.json
+scratch/
+tmp/
+*.tmp
+
+# OS & Editor Specific Files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Large binary test archives
+Prototype/data/5-pocket-jeans.pdf
+Prototype/data/500983_*.pdf

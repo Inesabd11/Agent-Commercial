@@ -1,0 +1,134 @@
+{
+  "header": {
+    "season": "272",
+    "shipment": "5872",
+    "order_po": "13546",
+    "prod_site": "DEMCO Confection Moknine",
+    "wash_site": "DEMCO D\u00e9lavage & Laser",
+    "article": "8457",
+    "style": "8457",
+    "fit": "BILL"
+  },
+  "rows": [
+    {
+      "kl": "03",
+      "gr": "02",
+      "material": "1281",
+      "description": "Organic Denim 98% CO / 2% EA 11oz",
+      "dim": 0,
+      "colour": "0005",
+      "operation": "Main body construction",
+      "confidence": 0.98
+    },
+    {
+      "kl": "10",
+      "gr": "05",
+      "material": "1528",
+      "description": "pocket lining ALOE Vert Coton/Polyester",
+      "dim": 0,
+      "colour": "0666",
+      "operation": "pocket bag front pocket",
+      "confidence": 0.98
+    },
+    {
+      "kl": "20",
+      "gr": "01",
+      "material": "2101",
+      "description": "metallic zipper 14 cm YKK Antique Brass",
+      "dim": 14,
+      "colour": "0247",
+      "operation": "fly closure",
+      "confidence": 0.98
+    },
+    {
+      "kl": "40",
+      "gr": "04",
+      "material": "4004",
+      "description": "interlining 50mm Art. 400 Bundvlies",
+      "dim": 50,
+      "colour": "0008",
+      "operation": "waistband; double fabric",
+      "confidence": 0.98
+    },
+    {
+      "kl": "40",
+      "gr": "01",
+      "material": "4151",
+      "description": "waistband interlining 104 mm Knopfloch",
+      "dim": 104,
+      "colour": "0008",
+      "operation": "reinforcement buttonhole",
+      "confidence": 0.98
+    },
+    {
+      "kl": "50",
+      "gr": "08",
+      "material": "5108",
+      "description": "bias binding Aloe 27 mm Schr\u00e4gband",
+      "dim": 27,
+      "colour": "0666",
+      "operation": "fly facing edge binding",
+      "confidence": 0.98
+    },
+    {
+      "kl": "60",
+      "gr": "09",
+      "material": "6902",
+      "description": "size/composition Label PPT 4099",
+      "dim": 0,
+      "colour": "0010",
+      "operation": "under waistband right",
+      "confidence": 0.98
+    },
+    {
+      "kl": "60",
+      "gr": "09",
+      "material": "6905",
+      "description": "foil carelabel Alberto",
+      "dim": 0,
+      "colour": "0010",
+      "operation": "attached to composition label",
+      "confidence": 0.98
+    },
+    {
+      "kl": "60",
+      "gr": "09",
+      "material": "63006",
+      "description": "woven label recl. Oeko Tex 100",
+      "dim": 0,
+      "colour": "0001",
+      "operation": "inside fly loop",
+      "confidence": 0.98
+    },
+    {
+      "kl": "60",
+      "gr": "02",
+      "material": "6200",
+      "description": "Alberto Premium Shank Button 28L",
+      "dim": 28,
+      "colour": "0247",
+      "operation": "center waistband closure",
+      "confidence": 0.98
+    },
+    {
+      "kl": "70",
+      "gr": "02",
+      "material": "7002",
+      "description": "yarn cord N\u00e4hgarn CORD",
+      "dim": 0,
+      "colour": "0005",
+      "operation": "decorative stitching front & back",
+      "confidence": 0.98
+    },
+    {
+      "kl": "70",
+      "gr": "01",
+      "material": "7001",
+      "description": "yarn kuma Schlie\u00dfnahtgarn",
+      "dim": 0,
+      "colour": "0005",
+      "operation": "overlock and main seam assembly",
+      "confidence": 0.98
+    }
+  ]
+}

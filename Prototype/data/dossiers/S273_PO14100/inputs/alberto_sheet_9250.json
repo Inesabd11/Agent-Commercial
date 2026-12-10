@@ -1,0 +1,92 @@
+{
+  "header": {
+    "export_id": "ALB-273-5910",
+    "season": "273",
+    "shipment": "5910",
+    "po": "14100",
+    "article": "6015",
+    "style": "9250 - CHINO RELAX",
+    "prod_site": "DEMCO Confection Moknine",
+    "wash_site": "DEMCO Teinture",
+    "date": "18.11.2026"
+  },
+  "rows": [
+    {
+      "kl": "03",
+      "gr": "01",
+      "material": "3010",
+      "description": "Chino Twill Gabardine Stretch 97% CO 3% EA",
+      "dim": 0,
+      "colour": "0240",
+      "operation": "Chino body assembly",
+      "category_fr": "Tissu Principal",
+      "contrib_demco": 0.0
+    },
+    {
+      "kl": "10",
+      "gr": "02",
+      "material": "1610",
+      "description": "Herringbone Pocketing Chevron White",
+      "dim": 0,
+      "colour": "0001",
+      "operation": "Slanted slash side pockets",
+      "category_fr": "Doublure Poches",
+      "contrib_demco": 0.9
+    },
+    {
+      "kl": "20",
+      "gr": "03",
+      "material": "2305",
+      "description": "Nylon coil zipper 16 cm YKK",
+      "dim": 16,
+      "colour": "0240",
+      "operation": "Fly zipper closure",
+      "category_fr": "Fermeture \u00e0 Glissi\u00e8re",
+      "contrib_demco": 0.45
+    },
+    {
+      "kl": "40",
+      "gr": "02",
+      "material": "4200-REV",
+      "description": "Bundvliss soft 30m waisband (Fusible interlinng)",
+      "dim": 30,
+      "colour": "0001",
+      "operation": "Waistband stabilizing tape",
+      "category_fr": "Thermocollant & Renfort",
+      "contrib_demco": 0.2
+    },
+    {
+      "kl": "60",
+      "gr": "04",
+      "material": "6150",
+      "description": "Natural Corozo Horn button 4-hole 24L",
+      "dim": 24,
+      "colour": "0008",
+      "operation": "Front waistband closure & back welt pockets",
+      "category_fr": "Accessoires & Boutons",
+      "contrib_demco": 0.0
+    },
+    {
+      "kl": "60",
+      "gr": "09",
+      "material": "6920",
+      "description": "Woven Alberto Chino label crest",
+      "dim": 0,
+      "colour": "0010",
+      "operation": "Inside back waistband center",
+      "category_fr": "\u00c9tiquettes & Badges",
+      "contrib_demco": 0.0
+    },
+    {
+      "kl": "70",
+      "gr": "01",
+      "material": "7050",
+      "description": "Fil Polyester T60 Gold surpiq\u00fbre ton sur ton",
+      "dim": 0,
+      "colour": "0240",
+      "operation": "Clean chino seam stitching",
+      "category_fr": "Fils \u00e0 Coudre",
+      "contrib_demco": 0.3
+    }
+  ]
+}

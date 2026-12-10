@@ -1,0 +1,134 @@
+{
+  "header": {
+    "season": "272",
+    "shipment": "5874",
+    "order_po": "13546",
+    "prod_site": "DEMCO",
+    "wash_site": "DEMCO",
+    "article": "5435",
+    "style": "8457",
+    "fit": "BILL"
+  },
+  "rows": [
+    {
+      "kl": "03",
+      "gr": "02",
+      "material": "1281",
+      "description": "Organic Denim",
+      "dim": 0,
+      "colour": "0005",
+      "operation": "Main body construction",
+      "confidence": 0.99
+    },
+    {
+      "kl": "10",
+      "gr": "05",
+      "material": "1528",
+      "description": "pocket lining ALOE",
+      "dim": 0,
+      "colour": "0666",
+      "operation": "pocket bag front pocket",
+      "confidence": 0.99
+    },
+    {
+      "kl": "40",
+      "gr": "04",
+      "material": "4004",
+      "description": "interlining 50mm Art. 400",
+      "dim": 50,
+      "colour": "0008",
+      "operation": "waistband; double fabric",
+      "confidence": 0.99
+    },
+    {
+      "kl": "40",
+      "gr": "01",
+      "material": "4151",
+      "description": "waistband interlining 104 mm",
+      "dim": 104,
+      "colour": "0008",
+      "operation": "reinforcement button",
+      "confidence": 0.99
+    },
+    {
+      "kl": "50",
+      "gr": "01",
+      "material": "5108",
+      "description": "bias binding Aloe 27 mm",
+      "dim": 27,
+      "colour": "0666",
+      "operation": "slit trimming upper fly edging",
+      "confidence": 0.99
+    },
+    {
+      "kl": "20",
+      "gr": "01",
+      "material": "2101",
+      "description": "metallic zipper 14 cm",
+      "dim": 14,
+      "colour": "0247",
+      "operation": "fly closure",
+      "confidence": 0.99
+    },
+    {
+      "kl": "60",
+      "gr": "09",
+      "material": "6902",
+      "description": "size/composition Label PPt 4099",
+      "dim": 0,
+      "colour": "0010",
+      "operation": "above right pocket bag under waistband",
+      "confidence": 0.99
+    },
+    {
+      "kl": "60",
+      "gr": "09",
+      "material": "6905",
+      "description": "foil carelabel",
+      "dim": 0,
+      "colour": "0010",
+      "operation": "attached to composition label",
+      "confidence": 0.99
+    },
+    {
+      "kl": "60",
+      "gr": "10",
+      "material": "63006",
+      "description": "woven label recl. Oeko Tex 100",
+      "dim": 0,
+      "colour": "0001",
+      "operation": "above composition label under waistband as loop",
+      "confidence": 0.99
+    },
+    {
+      "kl": "60",
+      "gr": "07",
+      "material": "6740",
+      "description": "woven label care instruction denim/ppt",
+      "dim": 0,
+      "colour": "0001",
+      "operation": "care labeling",
+      "confidence": 0.99
+    },
+    {
+      "kl": "70",
+      "gr": "02",
+      "material": "7002",
+      "description": "yarn cord",
+      "dim": 0,
+      "colour": "0005",
+      "operation": "pocket & inseam heavy stitching",
+      "confidence": 0.99
+    },
+    {
+      "kl": "70",
+      "gr": "01",
+      "material": "7001",
+      "description": "yarn kuma",
+      "dim": 0,
+      "colour": "0005",
+      "operation": "general assembly seam",
+      "confidence": 0.99
+    }
+  ]
+}
